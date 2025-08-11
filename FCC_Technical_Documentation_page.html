@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+   <link rel="stylesheet" href="FCC_Technical_Documentation_page.css" />
+   <title>HTML Documentation Page</title>
+</head>
+<body>
+      <nav id="navbar">
+         <header id="main-header">HTML Documentation</header>
+         <ul>
+            <li><a class="nav-link"  href="#What_is_HTML">What is HTML</a></li>
+            <li><a class="nav-link"  href="#HTML_example">HTML example</a></li>
+            <li><a class="nav-link"  href="#Basics_of_HTML">Basics of HTML</a></li>
+            <li><a class="nav-link"  href="#HTML_Hierarchy">HTML Hierarchy</a></li>
+            <li><a class="nav-link" href="#Web_Design_Basics">Web Design Basics</a></li>
+            <li><a class="nav-link" href="#HTML_Paragraphs">HTML Paragraphs</a></li>
+            <li><a class="nav-link" href="#HTML_Headings">HTML Headings</a></li>
+            <li><a class="nav-link"  href="#HTML_Inline_and_Block_Elements">HTML Inline and Block Elements</a></li>
+            <li><a class="nav-link"  href="#HTML_Links">HTML Links</a></li>
+         </ul>
+      </nav>
+    <main id="main-doc">
+      <section class="main-section" id="What_is_HTML">
+         <header>What is HTML</header>
+         <article class="main-article">
+            <p>Hypertext Markup Language (HTML) is the standard markup language for documents designed to be displayed in a web browser. It defines the content and structure of the web content. It is often assited by technologies such as Cascading Style Sheets (CSS) and scripting language such as JavaScript,
+a programing language.</p>
+            <ul>
+               <li>Hypertext is a way of organizing text that allows the reader to easily navigate and access related information. It takes the reader to a different part of the same web page, or to a different web page altogether.</li>
+               <li>A markup language is a computer language used to add structure and formatting to a text document. Markup languages use a system of tags to define the structure and content of a document. These are interperated by a program or application to display the document in a specific way.</li>
+            </ul>
+         </article>
+      </section>
+      <section class="main-section" id="HTML_example">
+         <header>HTML example</header>
+         <article>
+            <code>
+               &lt;!DOCTYPE html&gt;
+                  &lt;html&gt;
+                     &lt;head&gt;
+                        &lt;title&gt;HTML Learning&lt;/title&gt;
+                     &lt;/head&gt;
+                     &lt;body&gt;
+                         &lt;h1&gt;HTML Tutorial&lt;/h1&gt;
+                         &lt;p&gt;You'll learn about HTML.&lt;/p&gt; 
+                     &lt;/body&gt;
+                  &lt;/html&gt;  
+               
+            </code>
+         </article>
+      </section>
+      <section class="main-section" id="Basics_of_HTML">
+         <header>Basics of HTML</header>
+         <article>
+            <p>HTML(HyperText Markup Language) is a markup language used to structure and organize the content on a web page. It uses various tags to define the different elements on a page, such as headings, paragraphs, and links.</p>
+         </article>
+      </section>
+      <section class="main-section" id="HTML_Hierarchy">
+         <header>HTML Hierarchy</header>
+         <article>
+            <p>HTML elements are hierarchical, which means that they can be nested inside each other to create a tree-like structure of the content of the web page.
+               
+               This hierachical structure is called the DOM (Document Objective Model), and it is used by the web browser to render the web page.</p>
+            <p>For example...</p>
+            <code>
+               &lt;!DOCTYPE html&gt;
+                  &lt;html&gt;
+                     &lt;head&gt;
+                        &lt;title&gt;My Web Page&lt;/title&gt;
+                     &lt;/head&gt;
+                        &lt;body&gt;
+                           &lt;h1&gt;Hello, world!&lt;/h1&gt;
+                           &lt;p&gt;This is my first web page&lt;/p&gt;
+                           &lt;p&gt;It contains a &lt;strong&gt;main heading &lt;/strong&gt; and &lt;em&gt; paragraph &lt;em&gt;. &lt;/p&gt;
+                        &lt;/body&gt;
+                  &lt;/html&gt;
+            </code>
+            <p><b>In this example, the html element is the root element of the hierarchy and contains two child elements: head and body. The head element, in turn, contains a child element called the title, and the body element contains child elements: h1 and p.</b></p>
+         </article>
+      </section>
+      <section class="main-section" id="Web_Design_Basics">
+         <header>Web Design Basics</header>
+         <article>
+            <p>Web design refers to the process of creating and styling the apearance of a website. There are three fundemental technologies to building the modern website and web applications.</p>
+            <p>They are:</p>
+            <ul>
+               <li>HTML</li>
+               <li>CSS</li>
+               <li>JS</li>
+            </ul>
+            <p>These technologies work together to provide the structure , style, and interactivty of a web page.</p>
+            <h2>HTML</h2>
+            <p>HTML (HyperText Markup Language) is a markup language used to structure and organize the content on a web page. It uses various tags to define the diferent elements on a page, such as headings, paragraphs, and links.</p>
+            <p>Lets see an example:</p>
+            <code>
+               &lt;!DOCTYPE html&gt;
+                  &lt;html&gt;
+                     &lt;head&gt;
+                        &lt;title&gt;Page Title&lt;/title&gt;
+                     &lt;/head&gt;
+                     &lt;body&gt;
+                        &lt;h1&gt;Html Document&lt;/h1&gt;
+                        &lt;p&gt;We create easy to understand programming tutorials&lt;/p&gt;
+                     &lt;/body&gt;
+                  &lt;/html&gt;
+            </code>
+            <p>Here, we have an HTML document where:</p>
+            <ul>
+               <li>
+                  <span>&lt;h1&gt;</span>&mdash;heading of the document
+               </li>
+               <li>
+                  <span>&lt;p&gt;</span>&mdash;paragraph of the document 
+               </li>
+            </ul>
+            <p>The heading and paragraph tag in the above code help create a web page structure.</p>
+            <h2>CSS</h2>
+            <p>CSS (Cascading Style Sheets) is a style sheet language. It is used to style HTML documents.</p>
+            <p>It specifies how the element HTML look including their layout , colors, and fonts. We use ( &lt;style&gt; ) tag to add CSS to HTML documents Lets add some CSS our previous HTML code.</p>
+            <code>
+               &lt;!DOCTYPE html&gt;
+                  &lt;html&gt;
+                     &lt;head&gt;
+                        &lt;title&gt;Page Title&lt;/title&gt;
+                        &lt;style&gt;
+                           h1{
+                              color: blue;
+                           }
+                           p{
+                              color: green;
+                           }
+                        &lt;/style&gt;
+                     &lt;/head&gt;
+                     &lt;body&gt;
+                        &lt;h1&gt;CSS Document&lt;/h1&gt;
+                        &lt;p&gt;We create easy to understand programming tutorials.&lt;/p&gt;
+                     &lt;/body&gt;
+                  &lt;/html&gt;
+            </code>
+            <p>In the above code, we've applied CSS to (&lt;h1&gt;) and (&lt;p&gt;) tags to change their text color.</p>
+            <p>Notice the code,</p>
+            <code>
+               h1{
+                  color: blue;
+               }
+            </code>
+            <p>This CSS code turns the text color of every (&lt;h1&gt;) elements into blue.</p>
+         </article>
+      </section>
+      <section class="main-section" id="HTML_Paragraphs">
+         <header>HTML Paragraphs</header>
+         <article>
+            <p>The HTML tag is used to create paragraphs.</p>
+            <p>For example:</p>
+            <code>
+               &lt;p&gt;HTML is fun to learn.&lt;/p&gt;
+            </code>
+            <p>As we can see, a paragraph starts with the (&lt;p&gt;) and ends with the (&lt;/p&gt;) tag.</p>
+         </article>
+      </section>
+      <section class="main-section" id="HTML_Headings">
+         <header>HTML Headings</header>
+         <article>
+            <p>The HTML heading tags (&lt;h1&gt; to &lt;h6&gt;) are used to add headings to a webpage.</p>
+            <p>For example:</p>
+            <code>
+               &lt;h1&gt;This is heading 1.&lt;/h1&gt;
+               &lt;h2&gt;This is heading 2.&lt;/h2&gt;
+               &lt;h3&gt;This is heading 3.&lt;/h3&gt;
+               &lt;h4&gt;This is heading 4.&lt;/h4&gt;
+               &lt;h5&gt;This is heading 5.&lt;/h5&gt;
+               &lt;h6&gt;This is heading 6.&lt;/h6&gt;
+            </code>
+            <p>In the example we have used tags h1 to h6, when displayed in a web browser, would create headings of varying sizes and importance.</p>
+            <p>The h1 tag denotes the most important heading on the web page. Similarly, h6 denotes the least important heading.</p>
+            <p>The difference in sizes of heading tags comes from the browser's default styling. And, you can always change the styling of heading tags, including font size, using CSS.</p>
+         </article>
+      </section>
+      <section class="main-section" id="HTML_Inline_and_Block_Elements">
+         <header>HTML Inline and Block Elements</header>
+         <article>
+            <p>HTML elements can be broadly categorized into one of two categories:</p>
+            <ul>
+               <li>
+                  Inline Elements: &lt;span&gt;, &lt;a&gt;, &lt;strong&gt;, &lt;image&gt; etc.
+               </li>
+               <li>
+                  Block Elements: &lt;p&gt;, &lt;div&gt;, &lt;h1&gt;, &lt;figure&gt; etc.
+               </li>
+            </ul>
+            <h2>HTML Inline Elements</h2>
+            <p>Inline are displayed on the same line. They do not start on a new line and take up only as much width as their content require.</p> 
+            <p>An example is the (&lt;span&gt;) tag.</p>
+            <code>
+               &lt;p&gt;This is how &lt;span style="border: 1px solid black"&gt;span&lt;/span&gt; works. &lt;/p &gt;
+            </code>
+         </article>
+      </section>
+      <section class="main-section" id="HTML_Links">
+         <header>HTML Links</header>
+         <article>
+            <p>HTML links or hyperlinks connect one resource on the web to another. The resource may be an image, a web page, a programe, a video clip, an audio clip, an element within a web page, etc, or anything that can be hosted on the internet.</p>
+            <p>We use the HTML (&lt;a&gt;) tag to create hyperlinks. The syntax for the (&lt;a&gt;) tag is...</p>
+            <code>
+               &lt;a href="URL"&gt; Text &lt;/a&gt;>?
+            </code>
+            <p>Where,</p>
+            <ul>
+               <li>URL - the destination of the link</li>
+               <li>Text - the part that will visable as a link</li>
+            </ul>
+            <p>Clicking on the text will navigate you to the resource in the URL.
+            </p>
+            <p>For example:</p>
+            <p>Clicking on the following text, <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">MDN Web Docs</a> and <a href="https://en.wikipedia.org/wiki/HTML">Wikipedia</a> will take you to Wikipedia and the MDN Web Docs' HTML section so you can learn more about HTML and css.</p>
+         </article>
+      </section>
+    </main>
+</body>
+</html>

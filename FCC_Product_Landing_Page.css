@@ -1,0 +1,199 @@
+:root{
+        --white: #fff;
+        --text: hsl(228, 12%, 48%);
+        --brown: #4d3227;
+        --light-brown: #cd7700;
+        --white-brown: #ebc999;
+      }
+      * {
+        margin: 0;
+      }
+
+      body {
+        background-color: var(--brown);
+      }
+
+      ul {
+        list-style: none;
+      }
+
+      #header-img {
+        width: 60px;
+        object-fit: contain;
+      }
+
+      #nav-bar {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        align-items: center;
+        position: fixed;
+        width: 100%;
+        top: 0;
+        background-color: var(--white-brown);
+        padding: 10px;
+      }
+
+      .nav-links {
+        display: flex;
+        list-style: none;
+      }
+
+      .nav-links a {
+        text-decoration: none;
+        color: var(--text);
+        padding: 0 10px;
+      }
+
+      .logo-container {
+        display: flex;
+        align-items: center;
+      }
+
+      .the-product {
+        font-size: 25px;
+        margin-left: 10px;
+        font-weight: 800;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      }
+
+      #email-section {
+        margin-top: 100px;
+      }
+
+      input {
+        border-radius: 5px;
+        padding: 8px;
+        border: 1px solid;
+      }
+
+      #submit {
+        background-color: var(--light-brown);
+        color: #fff;
+        cursor: pointer;
+      }
+
+      h2 {
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        margin-bottom: 10px;
+      }
+
+      section::before {
+        display: block;
+        content: " ";
+        margin-top: -100px;
+        height: 100px;
+        visibility: hidden;
+        pointer-events: none;
+      }
+
+      section {
+        margin: 40px 20px;
+        text-align: center;
+      }
+
+      .icon {
+        color: var(--light-brown);
+        margin-right: 25px;
+      }
+
+      #features {
+        max-width: 800px;
+        margin: auto;
+        text-align: left;
+      }
+
+      .feature {
+        align-items: center;
+        display: flex;
+        justify-content: center;
+        margin: 20px;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      }
+
+      #video {
+        width: 80%;
+      }
+
+      #pricing {
+        display: flex;
+        justify-content: center;
+        height: 100%;
+        width: 100%;
+        text-align: center;
+        padding: 10px;
+        
+      }
+
+      .product {
+        border: solid #000000 3px;
+        border-radius: 2px;
+        /*text-align: center;*/
+        background-color: var(--white);
+      }
+
+      .product:first-child {
+        margin-left: 1,2rem;
+        margin-right: 1.2rem;
+      }
+
+      .product:last-child {
+        margin-right: 1.2rem;
+        margin-left: 1.2rem;
+      }
+
+      .product .board {
+        background-color: var(--white-brown);
+        font-size: 1.5rem;
+        padding: 1rem;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-weight: 200;
+      }
+
+      .product h2 {
+        margin-top: 20px;
+      }
+
+      .product ul {
+        padding: 0 4rem 1rem;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-size: medium;
+      }
+
+      .product .btn {
+        display: inline-block;
+        background-color: var(--light-brown);
+        margin: 1rem;
+      }
+
+      .product button {
+        border: 0;
+        margin: 15px 0;
+        font-weight: 400;
+      }
+
+      .btn {
+        padding: 0 20px;
+        height: 40px;
+        font-size: 1em;
+        font-weight: 800;
+        text-transform: uppercase;
+        border: 3px black solid;
+        border-radius: 2px;
+        background: transparent;
+        background-color: transparent;
+        cursor: pointer;
+      }
+
+      @media only screen and (max-width: 600px) {
+        #nav-bar {
+          flex-direction: row;
+        }
+
+        #pricing {
+          flex-direction: column;
+          max-width: fit-content;
+          align-items: center;
+        }
+
+      }

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+  <h1 id="title">freeCodeCamp Survey Form</h1>
+  <link rel="stylesheet" href="FCC_Survey_Form.css" />
+  </head>
+  <body>
+  <p id="description">Thank you for taking the time to help us improve the platform</p>
+  <form id="survey-form">
+    <fieldset>
+    <label id="name-label">Name<input id="name" required type="text" placeholder="Enter your name"/>
+    </label>
+    <label id="email-label">Email<input id="email" required type="email" placeholder="Enter your email"/>
+    </label>
+    <label id="number-label">Number<input id="number" type="number" min="5" max="8" placeholder="Enter number"/>
+    </label>
+    </fieldset>
+    <fieldset>
+      <label for="dropdown">Which option best describes your current role?
+        <select id="dropdown">
+          <option value=""></option>
+          <option value="1">Student</option>
+          <option value="2">Full Time Job</option>
+          <option value="3">Full Time learner</option>
+          <option value="4">Prefer not to say</option>
+          <option value="5">Other</option>
+        </select>
+      </label>
+      <fieldset/>
+      <fieldset>
+      <legend>Would you recommend freeCodeCamp to a friend? (required)</legend>
+      <label for="Definitely"><input id="Definitely"
+value="definitely"      
+type="radio" name="recommend">Definitely</label>
+      <label for="Maybe"><input id="Maybe"
+value="maybe" 
+type="radio" name="recommend">Maybe</label>
+      <label for="Not-sure"><input id="Not-sure"
+value="not-sure" 
+type="radio" name="recommend">Not sure</label>
+    </fieldset>
+    <fieldset>What would you like to see improved? (Check all that apply)
+     <label><input
+value="front-end"      type="checkbox">Front-end Projects</label>
+     <label><input
+value="back-end"
+type="checkbox">Back-end Projects</label>
+     <label><input
+value="data"      type="checkbox">Data Visualization</label>
+     <label><input
+value="challenges"      type="checkbox">Challenges</label> 
+    </fieldset>
+    <fieldset>
+      <label for="suggestions">Any comments or suggestions?<textarea id="suggestions" placeholder="Enter your comment here..."></textarea></label>
+    </fieldset>
+    <input id="submit" type="Submit" value="Submit"/>
+  </form>
+</body>
+</html>
